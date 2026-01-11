@@ -1,0 +1,34 @@
+INFO  17:54:30  (TestBase.java:97) - Writing debug log to: C:\Selenium Workspace/Logs/basic/PageObjectCode378.log
+INFO  17:54:30  (TestBase.java:158) - *************************************************************************
+INFO  17:54:30  (TestBase.java:159) - The 'PageObjectCode' test has started.
+INFO  17:54:30  (TestBase.java:160) - Start time: 09/12/2024 17:54:30
+INFO  17:54:30  (TestBase.java:161) - *************************************************************************
+INFO  17:54:34  (HomePage.java:17) - Verify that main page opened successfully
+INFO  17:54:35  (MenusPage.java:27) - Click on the link 'Signup/Login' 
+INFO  17:54:36  (LoginOrSignupPage.java:31) - Under New User Signup! Fill Name with Moshe Biton'
+INFO  17:54:36  (LoginOrSignupPage.java:24) - Under New User Signup! Fill email with MosheBiton0912241754408@gmail.com'
+INFO  17:54:36  (LoginOrSignupPage.java:38) - Click "signup
+INFO  17:54:38  (RegisterPage.java:24) - Fill password 123456'
+INFO  17:54:38  (RegisterPage.java:30) - Fill first name with Moshe'
+INFO  17:54:38  (RegisterPage.java:36) - Fill last name with Biton'
+INFO  17:54:38  (RegisterPage.java:42) - Fill address with 910 W Parker Rd'
+INFO  17:54:38  (RegisterPage.java:48) -  Choose a country United States
+INFO  17:54:38  (RegisterPage.java:55) - Fill state NY'
+INFO  17:54:38  (RegisterPage.java:60) - Fill city Buffalo'
+INFO  17:54:38  (RegisterPage.java:65) - Fill zip code 10001'
+INFO  17:54:38  (RegisterPage.java:72) - Fill mobile number 054-123-1234'
+INFO  17:54:38  (RegisterPage.java:78) - Click "create account"
+INFO  17:54:40  (MessagesPage.java:36) - Check in the message page that an account was created...
+INFO  17:54:40  (MessagesPage.java:44) - Click 'Continue'
+INFO  17:54:41  (HomePage.java:17) - Verify that main page opened successfully
+INFO  17:54:41  (MenusPage.java:33) - Verify Home screen open with option to Logout 
+ 
+INFO  17:54:41  (MenusPage.java:39) - Verify Home screen open with option to Delete 
+ 
+INFO  17:54:41  (TestBase.java:169) - *************************************************************************
+INFO  17:54:41  (TestBase.java:170) - The 'PageObjectCode' test has ended successfully.
+INFO  17:54:41  (TestBase.java:171) - Start time: 09/12/2024 17:54:30
+INFO  17:54:41  (TestBase.java:172) - End time:       09/12/2024 17:54:41.
+INFO  17:54:41  (TestBase.java:173) - -------------------------------------------------------------------------
+INFO  17:54:41  (TestBase.java:174) - Total run time: 0 days, 0 hours, 0 minutes, 11.370 seconds.
+INFO  17:54:41  (TestBase.java:175) - *************************************************************************

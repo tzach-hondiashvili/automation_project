@@ -1,0 +1,36 @@
+INFO  18:01:26  (TestBase.java:97) - Writing debug log to: C:\Selenium Workspace/Logs/basic/PageObjectCode209.log
+INFO  18:01:26  (TestBase.java:158) - *************************************************************************
+INFO  18:01:26  (TestBase.java:159) - The 'PageObjectCode' test has started.
+INFO  18:01:26  (TestBase.java:160) - Start time: 09/12/2024 18:01:26
+INFO  18:01:26  (TestBase.java:161) - *************************************************************************
+INFO  18:01:28  (HomePage.java:17) - Verify that main page opened successfully
+INFO  18:01:28  (MenusPage.java:27) - Click on the link 'Signup/Login' 
+INFO  18:01:29  (LoginOrSignupPage.java:18) - Verify that page 'Signup/Login' opened successfully
+INFO  18:01:29  (LoginOrSignupPage.java:32) - Under New User Signup! Fill Name with Moshe Biton'
+INFO  18:01:29  (LoginOrSignupPage.java:25) - Under New User Signup! Fill email with MosheBiton0912241801255@gmail.com'
+INFO  18:01:29  (LoginOrSignupPage.java:39) - Click "signup
+INFO  18:01:33  (RegisterPage.java:19) - Verify that register page opened successfully
+INFO  18:01:33  (RegisterPage.java:25) - Fill password 123456'
+INFO  18:01:33  (RegisterPage.java:31) - Fill first name with Moshe'
+INFO  18:01:33  (RegisterPage.java:37) - Fill last name with Biton'
+INFO  18:01:33  (RegisterPage.java:43) - Fill address with 910 W Parker Rd'
+INFO  18:01:33  (RegisterPage.java:49) -  Choose a country United States
+INFO  18:01:33  (RegisterPage.java:56) - Fill state NY'
+INFO  18:01:33  (RegisterPage.java:61) - Fill city Buffalo'
+INFO  18:01:33  (RegisterPage.java:66) - Fill zip code 10001'
+INFO  18:01:33  (RegisterPage.java:73) - Fill mobile number 054-123-1234'
+INFO  18:01:33  (RegisterPage.java:79) - Click "create account"
+INFO  18:01:35  (MessagesPage.java:36) - Check in the message page that an account was created...
+INFO  18:01:35  (MessagesPage.java:44) - Click 'Continue'
+INFO  18:01:37  (HomePage.java:17) - Verify that main page opened successfully
+INFO  18:01:38  (MenusPage.java:33) - Verify Home screen open with option to Logout 
+ 
+INFO  18:01:38  (MenusPage.java:39) - Verify Home screen open with option to Delete 
+ 
+INFO  18:01:38  (TestBase.java:169) - *************************************************************************
+INFO  18:01:38  (TestBase.java:170) - The 'PageObjectCode' test has ended successfully.
+INFO  18:01:38  (TestBase.java:171) - Start time: 09/12/2024 18:01:26
+INFO  18:01:38  (TestBase.java:172) - End time:       09/12/2024 18:01:38.
+INFO  18:01:38  (TestBase.java:173) - -------------------------------------------------------------------------
+INFO  18:01:38  (TestBase.java:174) - Total run time: 0 days, 0 hours, 0 minutes, 11.777 seconds.
+INFO  18:01:38  (TestBase.java:175) - *************************************************************************

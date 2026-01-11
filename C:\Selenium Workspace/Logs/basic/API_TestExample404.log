@@ -1,0 +1,77 @@
+INFO  09:52:20  (TestBase.java:97) - Writing debug log to: C:\Selenium Workspace/Logs/basic/API_TestExample404.log
+INFO  09:52:29  (TestBase.java:158) - *************************************************************************
+INFO  09:52:29  (TestBase.java:159) - The 'API_TestExample' test has started.
+INFO  09:52:29  (TestBase.java:160) - Start time: 07/01/2025 09:52:29
+INFO  09:52:29  (TestBase.java:161) - *************************************************************************
+DEBUG 09:52:29  (API_Helper1.java:26) - 
+
+============
+Request: 
+ =============
+posts/1
+DEBUG 09:52:30  (API_Helper1.java:30) - 
+
+============
+Response: 
+ =============
+{
+  "userId": 1,
+  "id": 1,
+  "title": "sunt aut facere repellat provident occaecati excepturi optio reprehenderit",
+  "body": "quia et suscipit\nsuscipit recusandae consequuntur expedita et cum\nreprehenderit molestiae ut ut quas totam\nnostrum rerum est autem sunt rem eveniet architecto"
+}
+DEBUG 09:52:30  (API_Helper1.java:38) - 
+
+============
+Request: 
+ =============
+albums
+{"userId": 1,"id": 1,"title": "quidem molestiae enim"}
+DEBUG 09:52:30  (API_Helper1.java:42) - 
+
+============
+Response: 
+ =============
+{
+  "userId": 1,
+  "id": 101,
+  "title": "quidem molestiae enim"
+}
+DEBUG 09:52:30  (API_Helper1.java:49) - 
+
+============
+Request: 
+ =============
+comments/1
+body: {"postId": 1,"id": 1,"name": "id labore ex et quam laborum","email": "Eliseo@gardner.biz","body": "laudantium enim quasi est quidem magnam voluptate ipsam eos\ntempora quo necessitatibus\ndolor quam autem quasi\nreiciendis et nam sapiente accusantium"}
+DEBUG 09:52:31  (API_Helper1.java:52) - 
+
+============
+Response XML: 
+ =============
+{
+  "postId": 1,
+  "id": 1,
+  "name": "id labore ex et quam laborum",
+  "email": "Eliseo@gardner.biz",
+  "body": "laudantium enim quasi est quidem magnam voluptate ipsam eos\ntempora quo necessitatibus\ndolor quam autem quasi\nreiciendis et nam sapiente accusantium"
+}
+DEBUG 09:52:31  (API_Helper1.java:58) - 
+
+============
+Request: 
+ =============
+users/1
+DEBUG 09:52:31  (API_Helper1.java:62) - 
+
+============
+Response: 
+ =============
+{}
+INFO  09:52:31  (TestBase.java:169) - *************************************************************************
+INFO  09:52:31  (TestBase.java:170) - The 'API_TestExample' test has ended successfully.
+INFO  09:52:31  (TestBase.java:171) - Start time: 07/01/2025 09:52:29
+INFO  09:52:31  (TestBase.java:172) - End time:       07/01/2025 09:52:31.
+INFO  09:52:31  (TestBase.java:173) - -------------------------------------------------------------------------
+INFO  09:52:31  (TestBase.java:174) - Total run time: 0 days, 0 hours, 0 minutes, 2.387 seconds.
+INFO  09:52:31  (TestBase.java:175) - *************************************************************************

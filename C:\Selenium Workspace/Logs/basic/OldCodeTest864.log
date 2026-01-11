@@ -1,0 +1,45 @@
+INFO  20:59:39  (TestBase.java:97) - Writing debug log to: C:\Selenium Workspace/Logs/basic/OldCodeTest864.log
+INFO  20:59:39  (TestBase.java:217) - Starting to record the test
+INFO  20:59:39  (FileUtilis.java:48) - Created dir: C:\Selenium Workspace/Recordings/basic/OldCodeTest
+INFO  20:59:39  (TestBase.java:223) - Saving recording to: 'C:\Selenium Workspace/Recordings/basic/OldCodeTest'.
+INFO  20:59:40  (TestBase.java:158) - *************************************************************************
+INFO  20:59:40  (TestBase.java:159) - The 'OldCodeTest' test has started.
+INFO  20:59:40  (TestBase.java:160) - Start time: 02/12/2024 20:59:40
+INFO  20:59:40  (TestBase.java:161) - *************************************************************************
+INFO  20:59:40  (OldCodeTest.java:38) - Starting user registration test
+INFO  20:59:40  (OldCodeTest.java:40) - Opening site 'https://www.automationexercise.com/'...
+INFO  20:59:43  (OldCodeTest.java:43) - Verify that main page opened successfully
+INFO  20:59:43  (OldCodeTest.java:46) - Click 'Signup / Login' Link
+INFO  20:59:44  (OldCodeTest.java:49) - Verify that page 'Signup/Login' opened successfully
+INFO  20:59:44  (OldCodeTest.java:52) - Under New User Signup! Fill email with Danieldal0212242059164@edu.hac.ac.il'
+INFO  20:59:44  (OldCodeTest.java:55) - Under New User Signup! Fill Name with Daniel Dalal'
+INFO  20:59:45  (OldCodeTest.java:58) - Click "signup
+INFO  20:59:46  (OldCodeTest.java:61) - Verify that register page opened successfully
+INFO  20:59:46  (OldCodeTest.java:64) - Click "Mr.
+INFO  20:59:47  (OldCodeTest.java:67) - Fill password Daniel12345'
+INFO  20:59:47  (OldCodeTest.java:70) - Selecting day with value '3'
+INFO  20:59:47  (OldCodeTest.java:75) - Selecting month with value '11'
+INFO  20:59:47  (OldCodeTest.java:80) - Selecting year with value '2000'
+INFO  20:59:47  (OldCodeTest.java:85) - Clicking 'Sign up for our newsletter' checkbox
+INFO  20:59:49  (OldCodeTest.java:88) - Clicking 'Receive special offers from our partners' checkbox
+FATAL 20:59:49  (TestBase.java:126) - no such element: Unable to locate element: {"method":"id","selector":"optin"}
+  (Session info: chrome=131.0.6778.86)
+  (Driver info: chromedriver=131.0.6778.69 (77e2244bbcda3ab9362d5b8aeeb006a86a6d4832-refs/branch-heads/6778@{#2141}),platform=Mac OS X 14.6.1 arm64) (WARNING: The server did not provide any stacktrace information)
+Command duration or timeout: 0 milliseconds
+For documentation on this error, please visit: http://seleniumhq.org/exceptions/no_such_element.html
+Build info: version: '3.14.0', revision: 'aacccce0', time: '2018-08-02T20:19:58.91Z'
+System info: host: 'h-MacBook-Air-sl-Tzach.local', ip: 'fe80:0:0:0:10e0:46a6:c82d:8ba3%en0', os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '14.6.1', java.version: '17.0.13'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, acceptSslCerts: false, browserConnectionEnabled: false, browserName: chrome, chrome: {chromedriverVersion: 131.0.6778.69 (77e2244bbcda..., userDataDir: /var/folders/yl/9whxqqp94hs...}, cssSelectorsEnabled: true, databaseEnabled: false, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60940}, handlesAlerts: true, hasTouchScreen: false, javascriptEnabled: true, locationContextEnabled: true, mobileEmulationEnabled: false, nativeEvents: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: MAC, platformName: MAC, proxy: Proxy(), rotatable: false, setWindowRect: true, strictFileInteractability: false, takesHeapSnapshot: true, takesScreenshot: true, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unexpectedAlertBehaviour: ignore, unhandledPromptBehavior: ignore, version: 131.0.6778.86, webStorageEnabled: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 9960e8c6210c2af043d9b981a2d38c48
+*** Element info: {Using=id, value=optin}
+INFO  20:59:49  (ApplicationManager1.java:124) - Application screenshot is saved in: C:\Selenium Workspace/Screenshots/basic/Failure screenshot for OldCodeTest0212242059278.png
+INFO  20:59:49  (TestBase.java:241) - Stop the recording of the test
+INFO  20:59:49  (TestBase.java:270) - Recording is saved in: /Users/tzachhondiashvili/Desktop/automation_project/C:\Selenium Workspace/Recordings/basic/OldCodeTest/OldCodeTest0212242059.avi
+INFO  20:59:49  (TestBase.java:181) - *************************************************************************
+INFO  20:59:49  (TestBase.java:182) - The 'OldCodeTest' test has ended with error.
+INFO  20:59:49  (TestBase.java:183) - Start time: 02/12/2024 20:59:40
+INFO  20:59:49  (TestBase.java:184) - End time:       02/12/2024 20:59:49.
+INFO  20:59:49  (TestBase.java:185) - -------------------------------------------------------------------------
+INFO  20:59:49  (TestBase.java:186) - Total run time: 0 days, 0 hours, 0 minutes, 9.497 seconds.
+INFO  20:59:49  (TestBase.java:187) - *************************************************************************

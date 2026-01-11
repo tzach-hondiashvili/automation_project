@@ -1,0 +1,32 @@
+INFO  10:58:23  (TestBase.java:97) - Writing debug log to: C:\Selenium Workspace/Logs/basic/OldCodeTest933.log
+INFO  10:58:23  (TestBase.java:158) - *************************************************************************
+INFO  10:58:23  (TestBase.java:159) - The 'OldCodeTest' test has started.
+INFO  10:58:23  (TestBase.java:160) - Start time: 14/01/2025 10:58:23
+INFO  10:58:23  (TestBase.java:161) - *************************************************************************
+INFO  10:58:23  (OldCodeTest.java:39) - Opening site 'https://www.automationexercise.com/'...
+INFO  10:58:26  (OldCodeTest.java:42) - Verify that main page opened successfully
+INFO  10:58:26  (OldCodeTest.java:45) - Click 'Signup / Login' Link
+INFO  10:58:28  (OldCodeTest.java:48) - Verify that page 'Signup/Login' opened successfully
+INFO  10:58:28  (OldCodeTest.java:51) - Under New User Signup! Fill Name with Moshe Biton'
+INFO  10:58:29  (OldCodeTest.java:54) - Under New User Signup! Fill email with MosheBiton1401251058973@gmail.com'
+INFO  10:58:29  (OldCodeTest.java:57) - Click "signup
+INFO  10:58:33  (OldCodeTest.java:60) - Verify that register page opened successfully
+INFO  10:58:33  (OldCodeTest.java:63) - Fill password 123456'
+INFO  10:58:34  (OldCodeTest.java:66) - Fill first name with Moshe'
+INFO  10:58:34  (OldCodeTest.java:69) - Fill last name with Biton'
+INFO  10:58:35  (OldCodeTest.java:72) - Fill address with 910 W Parker Rd'
+INFO  10:58:35  (OldCodeTest.java:75) -  Choose a country United States
+INFO  10:58:36  (OldCodeTest.java:79) - Fill state NY'
+INFO  10:58:37  (OldCodeTest.java:82) - Fill city Buffalo'
+INFO  10:58:37  (OldCodeTest.java:85) - Fill zip code 10001'
+INFO  10:58:38  (OldCodeTest.java:88) - Fill mobile number 054-123-1234'
+INFO  10:58:38  (OldCodeTest.java:91) - Click "create account"
+INFO  10:58:40  (OldCodeTest.java:94) - Check in the message page that an account was created...
+INFO  10:58:40  (OldCodeTest.java:99) - Click 'Continue'
+INFO  10:58:43  (TestBase.java:169) - *************************************************************************
+INFO  10:58:43  (TestBase.java:170) - The 'OldCodeTest' test has ended successfully.
+INFO  10:58:43  (TestBase.java:171) - Start time: 14/01/2025 10:58:23
+INFO  10:58:43  (TestBase.java:172) - End time:       14/01/2025 10:58:43.
+INFO  10:58:43  (TestBase.java:173) - -------------------------------------------------------------------------
+INFO  10:58:43  (TestBase.java:174) - Total run time: 0 days, 0 hours, 0 minutes, 19.886 seconds.
+INFO  10:58:43  (TestBase.java:175) - *************************************************************************

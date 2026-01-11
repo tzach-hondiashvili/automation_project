@@ -1,0 +1,21 @@
+INFO  10:32:19  (TestBase.java:97) - Writing debug log to: C:\Selenium Workspace/Logs/basic/AppiumTestExample390.log
+INFO  10:32:28  (TestBase.java:158) - *************************************************************************
+INFO  10:32:28  (TestBase.java:159) - The 'AppiumTestExample' test has started.
+INFO  10:32:28  (TestBase.java:160) - Start time: 21/01/2025 10:32:28
+INFO  10:32:28  (TestBase.java:161) - *************************************************************************
+INFO  10:32:28  (AppiumTestExample.java:18) - Click Delete
+INFO  10:32:31  (AppiumTestExample.java:21) - Click 2
+INFO  10:32:32  (AppiumTestExample.java:24) - Click +
+INFO  10:32:34  (AppiumTestExample.java:27) - Click 5
+INFO  10:32:35  (AppiumTestExample.java:30) - Click =
+INFO  10:32:36  (AppiumTestExample.java:33) - Get result...
+INFO  10:32:37  (AppiumTestExample.java:35) - Result is : 7
+INFO  10:32:37  (AppiumTestExample.java:37) - Rotate Landscape
+INFO  10:32:40  (AppiumTestExample.java:39) - Rotate Portrait
+INFO  10:32:40  (TestBase.java:169) - *************************************************************************
+INFO  10:32:40  (TestBase.java:170) - The 'AppiumTestExample' test has ended successfully.
+INFO  10:32:40  (TestBase.java:171) - Start time: 21/01/2025 10:32:28
+INFO  10:32:40  (TestBase.java:172) - End time:       21/01/2025 10:32:40.
+INFO  10:32:40  (TestBase.java:173) - -------------------------------------------------------------------------
+INFO  10:32:40  (TestBase.java:174) - Total run time: 0 days, 0 hours, 0 minutes, 11.745 seconds.
+INFO  10:32:40  (TestBase.java:175) - *************************************************************************
